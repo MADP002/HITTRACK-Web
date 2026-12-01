@@ -69,9 +69,9 @@ const DEFAULTS = {
   mapQuery: 'Makati, Metro Manila, Philippines',
   // Real Wild Bout rate card. Keep amounts in sync with src/lib/plans.js.
   plans: [
-    { name:'Trial', price:'0', period:'7 days', highlight:false, perks:['Full gym access','One intro class','Try before you commit'] },
-    { name:'Boxing — Monthly', price:'15,600', period:'per month', highlight:true, perks:['2 sessions per day','Personal instructor','3 months ₱42,900 · 6 months ₱81,900','Session packs from ₱3,500'] },
-    { name:'Muay Thai — Monthly', price:'20,800', period:'per month', highlight:false, perks:['2 sessions per day','Personal instructor','3 months ₱58,500 · 6 months ₱113,100','Session packs from ₱4,500'] },
+    { name:'Trial', price:'0', period:'7 days', highlight:false },
+    { name:'Boxing — Monthly', price:'15,600', period:'per month', highlight:true },
+    { name:'Muay Thai — Monthly', price:'20,800', period:'per month', highlight:false },
   ],
 }
 
@@ -524,15 +524,9 @@ export default function AboutUs() {
                     </div>
                     {isFree && <div style={{fontSize:12,color:'var(--t-muted)',fontWeight:600,marginTop:2}}>{plan.period}</div>}
                   </div>
-                  <div style={{height:1,background:'var(--t-s06)'}}/>
-                  <div style={{display:'flex',flexDirection:'column',gap:10,flex:1}}>
-                    {(plan.perks||[]).map((perk,j)=>(
-                      <div key={j} style={{display:'flex',alignItems:'flex-start',gap:10,fontSize:12,color:'var(--t-muted2)',lineHeight:1.5}}>
-                        <span style={{color,flexShrink:0,fontWeight:800}}>✓</span>
-                        <span>{perk}</span>
-                      </div>
-                    ))}
-                  </div>
+                  {/* Perk bullets removed on purpose (owner request) — cards show name + price only.
+                      Spacer keeps the buttons aligned at the bottom of each card. */}
+                  <div style={{flex:1}}/>
                   <button type="button" onClick={()=>navigate('/home')}
                     style={{background:plan.highlight?'linear-gradient(135deg,#e84a2f,#c93820)':'var(--t-s04)',
                       color:plan.highlight?'#fff':'var(--t-text)',border:plan.highlight?'none':'1px solid var(--t-s10)',
