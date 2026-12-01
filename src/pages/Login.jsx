@@ -204,7 +204,7 @@ export default function Login() {
             <div style={{textAlign:'center',marginBottom:18}}>
               <div style={{fontSize:36,marginBottom:4}}>🥊</div>
               <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:30,letterSpacing:'0.04em',color:'#f0ece8',lineHeight:1}}>
-                HIT<span style={{color:'#e84a2f'}}>TRACK</span>
+                WILDBOUT:HIT<span style={{color:'#e84a2f'}}>TRACK</span>
               </div>
             </div>
           )}
@@ -327,8 +327,8 @@ export default function Login() {
 
         <div style={{ position:'relative', zIndex:1, textAlign:'center' }}>
           {/* Main title */}
-          <div style={{ fontFamily:"'Bebas Neue',sans-serif", fontSize:88, letterSpacing:'0.04em', lineHeight:1, color:'#f0ece8', textShadow:'0 0 80px rgba(232,74,47,0.25)' }}>
-            HIT<span style={{ color:'#e84a2f', textShadow:'0 0 50px rgba(232,74,47,0.7)' }}>TRACK</span>
+          <div style={{ fontFamily:"'Bebas Neue',sans-serif", fontSize:'clamp(44px,5vw,80px)', letterSpacing:'0.04em', lineHeight:1, color:'#f0ece8', textShadow:'0 0 80px rgba(232,74,47,0.25)' }}>
+            WILDBOUT:HIT<span style={{ color:'#e84a2f', textShadow:'0 0 50px rgba(232,74,47,0.7)' }}>TRACK</span>
           </div>
 
           {/* Tagline */}

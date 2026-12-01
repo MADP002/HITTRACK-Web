@@ -105,7 +105,7 @@ function LoadingScreen() {
   return (
     <div style={{minHeight:'100vh',background:'#0e0c0c',display:'flex',alignItems:'center',justifyContent:'center',flexDirection:'column',gap:16,fontFamily:'Montserrat,sans-serif'}}>
       <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:32,letterSpacing:'0.06em',color:'#f0ece8'}}>
-        HIT<span style={{color:'#e84a2f'}}>TRACK</span>
+        WILDBOUT:HIT<span style={{color:'#e84a2f'}}>TRACK</span>
       </div>
       <div style={{width:36,height:36,border:'3px solid rgba(245,200,66,0.15)',borderTop:'3px solid #f5c842',borderRadius:'50%',animation:'spin 0.8s linear infinite'}}/>
       <div style={{fontSize:12,color:'#555'}}>Loading...</div>

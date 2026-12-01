@@ -146,7 +146,7 @@ export function evaluateAdaptations(state) {
     decisions.push({
       rule: 'NEW_MEMBER_BOOST',
       severity: 'info',
-      title: '👋 Welcome to HITTRACK',
+      title: '👋 Welcome to Wildbout:Hittrack',
       message: `You've logged ${state.totalWorkouts} workout${state.totalWorkouts === 1 ? '' : 's'}. The engine is learning your pace — keep going.`,
       dataUsed: { totalWorkouts: state.totalWorkouts },
       ts: fmtWhen(),

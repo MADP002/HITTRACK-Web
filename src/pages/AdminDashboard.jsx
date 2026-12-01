@@ -1812,7 +1812,7 @@ export default function AdminDashboard() {
         {/* TOPBAR */}
         <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',paddingBottom:8}}>
           <div style={{display:'flex',alignItems:'center',gap:12}}>
-            <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:24,letterSpacing:'0.06em',color:'#f0ece8'}}>HIT<span style={{color:'#e84a2f'}}>TRACK</span></div>
+            <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:24,letterSpacing:'0.06em',color:'#f0ece8'}}>WILDBOUT:HIT<span style={{color:'#e84a2f'}}>TRACK</span></div>
             <div style={{fontSize:10,fontWeight:700,color:'#e84a2f',background:'rgba(232,74,47,0.12)',border:'1px solid rgba(232,74,47,0.3)',borderRadius:50,padding:'4px 14px',letterSpacing:'0.1em'}}>ADMIN PORTAL</div>
             {pending.length>0&&<div style={{fontSize:10,fontWeight:700,color:'#f5c842',background:'rgba(245,200,66,0.12)',border:'1px solid rgba(245,200,66,0.3)',borderRadius:50,padding:'4px 12px'}}>⏳ {pending.length} pending coach{pending.length>1?'es':''}</div>}
           </div>
@@ -3095,7 +3095,7 @@ export default function AdminDashboard() {
               <div id="daily-report" style={{overflowY:'auto',padding:'28px 34px',background:'#fff',color:'#111',fontFamily:"'Montserrat',sans-serif"}}>
                 <div style={{display:'flex',justifyContent:'space-between',alignItems:'flex-start',borderBottom:'3px solid #111',paddingBottom:10}}>
                   <div>
-                    <div style={{fontSize:20,fontWeight:900,letterSpacing:'0.04em'}}>HITTRACK — DAILY REPORT</div>
+                    <div style={{fontSize:20,fontWeight:900,letterSpacing:'0.04em'}}>WILDBOUT:HITTRACK — DAILY REPORT</div>
                     <div style={{fontSize:12,color:'#444',marginTop:2}}>Wild Bout Boxing Gym · Makati</div>
                   </div>
                   <div style={{textAlign:'right',fontSize:11,color:'#444'}}>
@@ -3178,7 +3178,7 @@ export default function AdminDashboard() {
                 )}
 
                 <div style={{marginTop:26,paddingTop:10,borderTop:'1px solid #ccc',fontSize:10,color:'#666',display:'flex',justifyContent:'space-between'}}>
-                  <span>HITTRACK Gym Management System</span>
+                  <span>Wildbout:Hittrack Gym Management System</span>
                   <span>Signature: ____________________</span>
                 </div>
               </div>

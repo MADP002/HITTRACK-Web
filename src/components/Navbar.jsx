@@ -218,7 +218,7 @@ export default function Navbar({ user }) {
           <div style={{background:'linear-gradient(135deg,var(--t-card),var(--t-card2))',borderRadius:20,border:'1px solid rgba(232,74,47,0.2)',boxShadow:'0 20px 60px var(--t-sh-md)',padding:isMobile?'30px 24px':'40px',maxWidth:380,width:'100%',textAlign:'center'}}>
             <div style={{fontSize:44,marginBottom:12}}>👋</div>
             <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:24,color:'var(--t-text)',marginBottom:8}}>LOG OUT?</div>
-            <div style={{fontSize:13,color:'var(--t-muted)',lineHeight:1.7,marginBottom:24}}>Are you sure you want to sign out of HITTRACK?</div>
+            <div style={{fontSize:13,color:'var(--t-muted)',lineHeight:1.7,marginBottom:24}}>Are you sure you want to sign out of Wildbout:Hittrack?</div>
             <div style={{display:'flex',gap:12,justifyContent:'center'}}>
               <button onClick={()=>setShowLogout(false)} style={{background:'transparent',color:'var(--t-dim3)',border:'1.5px solid var(--t-s10)',borderRadius:50,padding:'10px 24px',fontSize:13,fontWeight:700,cursor:'pointer'}}>Cancel</button>
               <button onClick={handleLogout} style={{background:'linear-gradient(135deg,#e84a2f,#c93820)',color:'#fff',border:'none',borderRadius:50,padding:'10px 24px',fontSize:13,fontWeight:700,cursor:'pointer',boxShadow:'0 4px 16px rgba(232,74,47,0.4)'}}>Yes, Logout</button>

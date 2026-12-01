@@ -14,19 +14,17 @@ const glass = (extra={}) => ({
 // Our coaches — hardcoded to match the mobile About page (the real Wild Bout
 // coaching staff). Mirrors HITTRACK-App-main/app/(member)/about.jsx COACHES.
 // Kept static (not pulled from Firestore coach accounts) so the page always shows
-// the two real coaches with their certifications, never test/example accounts.
+// the two real coaches, never test/example accounts.
 const COACHES = [
   {
     name: 'Coach Rafael Labordo', role: 'Head Coach · 16 Years Experience',
     initial: 'RL', specialty: 'Boxing · Muay Thai', color: '#e84a2f',
     achievement: '2x Awardee of Makati Government Professional Instructor',
-    cert: '/coaches/rafael-cert.png',
   },
   {
     name: 'Coach Michael Labordo', role: 'Assistant Coach · 8 Years Experience',
     initial: 'ML', specialty: 'Boxing · Conditioning', color: '#f5c842',
     achievement: '3x URCC Winner',
-    cert: '/coaches/michael-cert.png',
   },
 ]
 
@@ -413,12 +411,10 @@ export default function AboutUs() {
                   </div>
                 </div>
                 <div style={{marginTop:18,position:'relative',zIndex:1}}>
-                  <div style={{display:'flex',alignItems:'center',gap:8,padding:'10px 14px',background:`${coach.color}11`,border:`1px solid ${coach.color}33`,borderRadius:12,marginBottom:14}}>
+                  <div style={{display:'flex',alignItems:'center',gap:8,padding:'10px 14px',background:`${coach.color}11`,border:`1px solid ${coach.color}33`,borderRadius:12}}>
                     <span style={{fontSize:15}}>🏆</span>
                     <span style={{fontSize:12,fontWeight:700,color:coach.color,lineHeight:1.4}}>{coach.achievement}</span>
                   </div>
-                  <div style={{fontSize:9,fontWeight:700,color:'var(--t-dim2)',letterSpacing:'0.12em',textTransform:'uppercase',marginBottom:8}}>Certification</div>
-                  <img src={coach.cert} alt={`${coach.name} certification`} style={{width:'100%',borderRadius:12,border:'1px solid var(--t-s08)',background:'var(--t-card2)',display:'block'}}/>
                 </div>
               </div>
             ))}

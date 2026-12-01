@@ -492,7 +492,7 @@ export default function Profile(){
           <div style={{...glass(),padding:'36px 40px',maxWidth:380,width:'90%',textAlign:'center'}}>
             <div style={{fontSize:40,marginBottom:12}}>👋</div>
             <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:22,color:'var(--t-text)',marginBottom:8}}>LOG OUT?</div>
-            <div style={{fontSize:13,color:'var(--t-muted)',lineHeight:1.7,marginBottom:24}}>Are you sure you want to sign out of HITTRACK?</div>
+            <div style={{fontSize:13,color:'var(--t-muted)',lineHeight:1.7,marginBottom:24}}>Are you sure you want to sign out of Wildbout:Hittrack?</div>
             <div style={{display:'flex',gap:12,justifyContent:'center'}}>
               <button onClick={()=>setLogoutConfirm(false)} style={{background:'transparent',color:'var(--t-dim3)',border:'1.5px solid var(--t-s10)',borderRadius:50,padding:'10px 24px',fontSize:13,fontWeight:700,cursor:'pointer'}}>Cancel</button>
               <button onClick={handleLogout} style={{background:'linear-gradient(135deg,#e84a2f,#c93820)',color:'#fff',border:'none',borderRadius:50,padding:'10px 24px',fontSize:13,fontWeight:700,cursor:'pointer'}}>Yes, Logout</button>
@@ -1018,7 +1018,7 @@ export default function Profile(){
             <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',padding:'14px 0',borderBottom:'1px solid var(--t-s04)'}}>
               <div>
                 <div style={{fontSize:13,fontWeight:700,color:'var(--t-text)',marginBottom:2}}>Logout</div>
-                <div style={{fontSize:11,color:'var(--t-dim3)'}}>Sign out of your HITTRACK account</div>
+                <div style={{fontSize:11,color:'var(--t-dim3)'}}>Sign out of your Wildbout:Hittrack account</div>
               </div>
               <button onClick={()=>setLogoutConfirm(true)} style={{background:'var(--t-s04)',border:'1.5px solid var(--t-s10)',borderRadius:50,padding:'8px 20px',fontSize:12,fontWeight:700,color:'var(--t-text)',cursor:'pointer',transition:'all 0.2s'}}
                 onMouseEnter={e=>{e.currentTarget.style.borderColor='rgba(232,74,47,0.4)';e.currentTarget.style.color='#e84a2f'}}
