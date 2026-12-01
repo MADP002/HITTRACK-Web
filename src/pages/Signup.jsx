@@ -385,8 +385,8 @@ export default function Signup() {
           <div style={{position:'absolute',width:500,height:500,borderRadius:'50%',background:'radial-gradient(circle,rgba(232,74,47,0.1),transparent 68%)',pointerEvents:'none'}}/>
           <div style={{position:'relative',zIndex:1,textAlign:'center'}}>
             <div style={{fontSize:72,marginBottom:16,animation:'gloveFloat 3s ease-in-out infinite'}}>🥊</div>
-            <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:72,letterSpacing:'0.04em',lineHeight:1,color:'#f0ece8',textShadow:'0 0 80px rgba(232,74,47,0.25)'}}>
-              HIT<span style={{color:'#e84a2f',textShadow:'0 0 50px rgba(232,74,47,0.7)'}}>TRACK</span>
+            <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:'clamp(40px,4.4vw,68px)',letterSpacing:'0.04em',lineHeight:1,color:'#f0ece8',textShadow:'0 0 80px rgba(232,74,47,0.25)'}}>
+              WILDBOUT:HIT<span style={{color:'#e84a2f',textShadow:'0 0 50px rgba(232,74,47,0.7)'}}>TRACK</span>
             </div>
             <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:18,letterSpacing:'0.25em',color:'#e84a2f',marginTop:10,fontStyle:'italic'}}>Join the Fight</div>
             <div style={{display:'flex',alignItems:'center',gap:14,margin:'24px auto',maxWidth:280}}>
@@ -415,7 +415,7 @@ export default function Signup() {
             <div style={{textAlign:'center',marginBottom:18}}>
               <div style={{fontSize:36,marginBottom:4}}>🥊</div>
               <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:30,letterSpacing:'0.04em',color:'#f0ece8',lineHeight:1}}>
-                HIT<span style={{color:'#e84a2f'}}>TRACK</span>
+                WILDBOUT:HIT<span style={{color:'#e84a2f'}}>TRACK</span>
               </div>
             </div>
           )}

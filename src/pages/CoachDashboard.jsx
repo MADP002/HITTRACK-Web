@@ -1399,7 +1399,7 @@ export default function CoachDashboard(){
         {/* NAV */}
         <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',paddingBottom:4}}>
           <div style={{display:'flex',alignItems:'center',gap:12}}>
-            <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:22,letterSpacing:'0.06em',color:'#f0ece8'}}>HIT<span style={{color:'#e84a2f'}}>TRACK</span></div>
+            <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:22,letterSpacing:'0.06em',color:'#f0ece8'}}>WILDBOUT:HIT<span style={{color:'#e84a2f'}}>TRACK</span></div>
             <div style={{fontSize:10,fontWeight:700,color:'#42a5f5',background:'rgba(66,165,245,0.12)',border:'1px solid rgba(66,165,245,0.3)',borderRadius:50,padding:'4px 14px',letterSpacing:'0.1em'}}>COACH PORTAL</div>
           </div>
           <div style={{display:'flex',alignItems:'center',gap:8}}>

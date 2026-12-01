@@ -336,7 +336,7 @@ export default function ProgramBuilder() {
       {/* Header */}
       <div style={s.header}>
         <div style={s.logo}>
-          HIT<span style={{ color: 'var(--a-red)' }}>TRACK</span>
+          WILDBOUT:HIT<span style={{ color: 'var(--a-red)' }}>TRACK</span>
         </div>
         <div style={s.headerSub}>Program Setup · One time only</div>
       </div>
@@ -719,7 +719,7 @@ function GeneratingScreen({ form }) {
 
   return (
     <div style={s.genPage}>
-      <div style={s.logo}>HIT<span style={{ color: 'var(--a-red)' }}>TRACK</span></div>
+      <div style={s.logo}>WILDBOUT:HIT<span style={{ color: 'var(--a-red)' }}>TRACK</span></div>
       <div style={{ fontFamily: "'Bebas Neue',sans-serif", fontSize: 28, letterSpacing: '0.06em', color: 'var(--t-text)', textAlign: 'center' }}>
         Building Your Program...
       </div>
@@ -791,7 +791,7 @@ function DoneScreen({ navigate, form, bmi, bmiLabel, bmiColor }) {
         Your Program is Ready!
       </div>
       <div style={{ fontSize: 13, color: 'var(--t-muted)', textAlign: 'center', maxWidth: 400 }}>
-        Welcome to HITTRACK, {form.name.split(' ')[0]}! Your personalized boxing program has been created.
+        Welcome to Wildbout:Hittrack, {form.name.split(' ')[0]}! Your personalized boxing program has been created.
       </div>
 
       {/* Summary */}

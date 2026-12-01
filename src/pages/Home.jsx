@@ -1079,7 +1079,7 @@ export default function Home() {
             <div style={{padding:'36px 30px 30px'}}>
               <div style={{fontSize:56,marginBottom:10,lineHeight:1}}>🎉</div>
               <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:30,letterSpacing:'0.04em',color:'var(--t-text)',lineHeight:1.1,marginBottom:10}}>
-                WELCOME TO HITTRACK!
+                WELCOME TO WILDBOUT:HITTRACK!
               </div>
               <div style={{display:'inline-flex',alignItems:'center',gap:8,padding:'8px 16px',background:'rgba(66,165,245,0.12)',border:'1px solid rgba(66,165,245,0.35)',borderRadius:50,marginBottom:18}}>
                 <span style={{fontSize:9,fontWeight:800,letterSpacing:'0.1em',color:'var(--a-blue)',textTransform:'uppercase'}}>Trial</span>
@@ -1088,7 +1088,7 @@ export default function Home() {
                 </span>
               </div>
               <div style={{fontSize:13,color:'var(--t-muted2)',lineHeight:1.7,marginBottom:24}}>
-                You{'’'}re on a <strong style={{color:'var(--a-blue)'}}>7-day trial</strong>. Book classes, track your workouts, and explore everything HITTRACK offers. When your trial ends, speak with the gym admin to continue your membership.
+                You{'’'}re on a <strong style={{color:'var(--a-blue)'}}>7-day trial</strong>. Book classes, track your workouts, and explore everything Wildbout:Hittrack offers. When your trial ends, speak with the gym admin to continue your membership.
               </div>
               <button onClick={()=>setShowTrialWelcome(false)}
                 style={{width:'100%',background:'linear-gradient(135deg,#42a5f5,#1e6db8)',color:'#fff',border:'none',borderRadius:50,padding:'14px',fontSize:14,fontWeight:800,letterSpacing:'0.04em',cursor:'pointer',boxShadow:'0 6px 20px rgba(66,165,245,0.4)'}}>
@@ -1569,7 +1569,7 @@ export default function Home() {
             <div style={{display:'flex',alignItems:'center',gap:12}}>
               <div style={s.heroAvatar}>{(profile.name||'A')[0].toUpperCase()}</div>
               <div>
-                <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:14,letterSpacing:'0.06em',color:'var(--t-muted)'}}>HIT<span style={{color:'var(--a-red)'}}>TRACK</span></div>
+                <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:14,letterSpacing:'0.06em',color:'var(--t-muted)'}}>WILDBOUT:HIT<span style={{color:'var(--a-red)'}}>TRACK</span></div>
                 <div style={{fontSize:18,fontWeight:700}}>Welcome, <em style={{color:'var(--a-red)',fontStyle:'normal'}}>{profile.name||'Athlete'}!</em></div>
                 <div style={{fontSize:11,color:'var(--t-dim3)',marginTop:2}}>{date}</div>
               </div>
