@@ -14,17 +14,12 @@ const glass = (extra={}) => ({
 // Our coaches — hardcoded to match the mobile About page (the real Wild Bout
 // coaching staff). Mirrors HITTRACK-App-main/app/(member)/about.jsx COACHES.
 // Kept static (not pulled from Firestore coach accounts) so the page always shows
-// the two real coaches, never test/example accounts.
+// the real coaching staff, never test/example accounts.
 const COACHES = [
   {
     name: 'Coach Rafael Labordo', role: 'Head Coach · 16 Years Experience',
     initial: 'RL', specialty: 'Boxing · Muay Thai', color: '#e84a2f',
     achievement: '2x Awardee of Makati Government Professional Instructor',
-  },
-  {
-    name: 'Coach Michael Labordo', role: 'Assistant Coach · 8 Years Experience',
-    initial: 'ML', specialty: 'Boxing · Conditioning', color: '#f5c842',
-    achievement: '3x URCC Winner',
   },
 ]
 
@@ -251,7 +246,7 @@ export default function AboutUs() {
   const liveStats = [
     { val: yearsRunning, suffix: '+', label:'Years Running', icon:'📅', loading: configLoading },
     { val: statCounts.members, suffix: '', label:'Active Members', icon:'👊', loading: statsLoading },
-    { val: COACHES.length, suffix: '', label:'Expert Coaches', icon:'🥊', loading: false },
+    { val: COACHES.length, suffix: '', label: COACHES.length === 1 ? 'Expert Coach' : 'Expert Coaches', icon:'🥊', loading: false },
     { val: statCounts.classes, suffix: '', label:'Scheduled Classes', icon:'📋', loading: statsLoading },
   ]
 
@@ -395,7 +390,7 @@ export default function AboutUs() {
             <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:40,color:'var(--t-text)'}}>Our Coaches</div>
           </div>
 
-          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(340px,1fr))',gap:20}}>
+          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(340px,100%),560px))',justifyContent:'center',gap:20}}>
             {COACHES.map((coach)=>(
               <div key={coach.name} style={{...glass({borderRadius:24}),padding:'36px 32px',position:'relative',overflow:'hidden',border:`1px solid ${coach.color}22`}}>
                 <div style={{position:'absolute',top:-30,right:-30,width:120,height:120,background:`radial-gradient(circle,${coach.color}22,transparent 70%)`,pointerEvents:'none'}}/>

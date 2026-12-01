@@ -349,7 +349,7 @@ export default function Login() {
 
           {/* Stats */}
           <div style={{ display:'flex', gap:14, justifyContent:'center' }}>
-            {[{val:'40+',label:'Members'},{val:'2',label:'Coaches'},{val:'10+',label:'Classes'}].map((st,i) => (
+            {[{val:'40+',label:'Members'},{val:'1',label:'Coach'},{val:'10+',label:'Classes'}].map((st,i) => (
               <div key={i} style={{ background:'rgba(232,74,47,0.07)', border:'1px solid rgba(232,74,47,0.2)', borderRadius:14, padding:'14px 20px', textAlign:'center', backdropFilter:'blur(8px)' }}>
                 <div style={{ fontFamily:"'Bebas Neue',sans-serif", fontSize:30, color:'#e84a2f', lineHeight:1, textShadow:'0 0 16px rgba(232,74,47,0.4)' }}>{st.val}</div>
                 <div style={{ fontSize:9, color:'#555', fontWeight:700, letterSpacing:'0.1em', marginTop:4, textTransform:'uppercase' }}>{st.label}</div>
